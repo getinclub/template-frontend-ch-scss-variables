@@ -1,0 +1,6 @@
+{
+  "name": "scss-challenge",
+  "private": true,
+  "scripts": { "build": "sass src/styles.scss dist/styles.css", "check": "node scripts/check.mjs" },
+  "devDependencies": { "sass": "^1.80.0" }
+}
